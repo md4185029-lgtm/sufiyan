@@ -1,0 +1,1 @@
+print("sufiyan bhai zindabad")
